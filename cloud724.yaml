@@ -171,11 +171,11 @@ proxies:
     obfs-opts:
         mode: http
         host: www.microsoft.com
-  - name: HK-200M-ch
+  - name: JP-200M-ch
     type: snell
-    server: 8.210.123.119
+    server: 104.234.155.110
     port: 80
-    psk: cloud724
+    psk: 72444
     obfs-opts:
         mode: http
         host: www.microsoft.com
@@ -196,7 +196,7 @@ proxy-groups:
     proxies:
       - TX-hk
       - HK-200M-KE
-      - HK-200M-ch
+      - JP-200M-ch
       - US-200M
     type: select
     url: http://www.gstatic.com/generate_204
