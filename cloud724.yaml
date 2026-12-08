@@ -155,10 +155,10 @@ cfw-conn-break-strategy:
   mode: false
 cfw-child-process: []
 proxies:
-  - name: TX-hk
+  - name: TW
     type: snell
-    server: 43.161.233.62
-    port: 8080
+    server: 111.243.104.106
+    port: 10037
     psk: 72444
     obfs-opts:
         mode: http
@@ -194,7 +194,7 @@ proxy-groups:
       - PROXY_W
   - name: PROXY_W
     proxies:
-      - TX-hk
+      - TW
       - HK-200M-KE
       - JP-200M-ch
       - US-200M
