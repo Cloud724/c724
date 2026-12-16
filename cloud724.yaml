@@ -165,8 +165,8 @@ proxies:
         host: www.microsoft.com
   - name: HK-200M-KE
     type: snell
-    server: 47.242.15.54
-    port: 80
+    server: 162.14.132.217
+    port: 17073
     psk: 72444
     obfs-opts:
         mode: http
